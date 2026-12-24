@@ -3,6 +3,8 @@
 A single-file, offline web tool that prints a certificate for every name on a list. Paste the names, fill in the details once, and print or save the whole batch as one PDF.
 
 > This repository describes the product and shows how it works. The tool itself is distributed as a Gumroad download, so the application file is not included here.
+>
+> **Get CertiSheaf:** https://affiliaterum.gumroad.com/l/hxvhof
 
 ## The problem
 
